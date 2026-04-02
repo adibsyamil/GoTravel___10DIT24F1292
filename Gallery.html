@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go Travel</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <style>
+        /* Tukar tema warna kepada Biru */
+        .custom-theme {
+            background-color: #0056b3 !important;
+        }
+
+        .navbar {
+            padding-top: 0.5rem;
+            padding-bottom: 0.5rem;
+        }
+
+        .navbar-brand img {
+            width: 45px;
+            height: 45px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 2px solid white;
+        }
+
+        /* Footer Biru Fixed */
+        footer {
+            background-color: #0056b3 !important;
+            color: white;
+        }
+
+        body {
+            padding-bottom: 100px;
+        }
+
+        /* Warna hover/active pada dropdown */
+        .dropdown-item:active {
+            background-color: #0056b3;
+        }
+
+        /*Add your style here (if any)*/
+    </style>
+</head>
+
+<body>
+
+    <header class="custom-theme shadow-sm">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-5">
+                <a class="navbar-brand d-flex align-items-center" href="index.html">
+                    <img src="logo.png" alt="Logo">
+                    <span style="font-size: 1.5rem; color: white; margin-left: 10px;">GoTravel</span>
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="nav" style="font-size: 1.1rem;">
+                    <ul class="navbar-nav ms-auto d-flex gap-3">
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="Home.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="Gallery.html">Gallery</a> </li>
+                        <li class="nav-item"><a class="nav-link" href="Booking.html">Booking</a></li>
+                        
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-5">
+        
+
+        <section class="mt-4">
+            <div class="mt-4 text-center">
+    <h3>Explore Destinations</h3>
+    <p>Hover over the images to learn more about each destination.</p>
+</div>
+
+<h3 class="mt-5">Our Team (Staff Role)</h3>
+
+<div class="row mt-3">
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-center p-3 shadow">
+            <img src="image1.jpg" class="square mb-2" width="200">
+            
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-center p-3 shadow">
+            <img src="image2.jpg" class="square mb-2" width="200">
+            
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3">
+        <div class="card text-center p-3 shadow">
+            <img src="image3.jpg" class="square mb-2" width="200">
+            
+        </div>
+    </div>
+
+</div>
+        </section>
+    </main>
+
+    <footer class="fixed-bottom text-center py-3">
+        <div class="container">
+            <p class="mb-0"> &copy; 2026 WEB DESIGN TECHNOLOGY | PREPARED BY: MUHAMMAD ADIB SYAMIL BIN OMAR (10DIT24F1292)</p>
+        </div>
+    </footer>
+
+    <script>
+        var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+
+tooltipTriggerList.map(function (el) {
+  return new bootstrap.Tooltip(el)
+});
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
